@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3B82F6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Owl body -->
+  <ellipse cx="128" cy="140" rx="55" ry="65" fill="url(#grad)" stroke="#1e1e3f" stroke-width="3"/>
+  
+  <!-- Owl head -->
+  <circle cx="128" cy="90" r="50" fill="url(#grad)" stroke="#1e1e3f" stroke-width="3"/>
+  
+  <!-- Eyes -->
+  <circle cx="110" cy="85" r="16" fill="#fff" stroke="#1e1e3f" stroke-width="2"/>
+  <circle cx="146" cy="85" r="16" fill="#fff" stroke="#1e1e3f" stroke-width="2"/>
+  <circle cx="110" cy="85" r="8" fill="#1e1e3f"/>
+  <circle cx="146" cy="85" r="8" fill="#1e1e3f"/>
+  
+  <!-- Beak -->
+  <path d="M 128 95 L 120 105 L 136 105 Z" fill="#FFA500" stroke="#1e1e3f" stroke-width="2"/>
+  
+  <!-- Headphones arc -->
+  <path d="M 75 75 Q 75 45 128 45 Q 181 45 181 75" fill="none" stroke="#1e1e3f" stroke-width="6" stroke-linecap="round"/>
+  
+  <!-- Left ear cup -->
+  <rect x="65" y="70" width="20" height="28" rx="10" fill="#1e1e3f" stroke="#3B82F6" stroke-width="2"/>
+  
+  <!-- Right ear cup -->
+  <rect x="171" y="70" width="20" height="28" rx="10" fill="#1e1e3f" stroke="#3B82F6" stroke-width="2"/>
+  
+  <!-- Laptop -->
+  <rect x="85" y="180" width="86" height="50" rx="3" fill="#1e1e3f" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="90" y="185" width="76" height="35" fill="#3B82F6"/>
+  
+  <!-- Code lines on screen -->
+  <line x1="95" y1="195" x2="120" y2="195" stroke="#8B5CF6" stroke-width="2"/>
+  <line x1="95" y1="203" x2="145" y2="203" stroke="#8B5CF6" stroke-width="2"/>
+  <line x1="95" y1="211" x2="130" y2="211" stroke="#8B5CF6" stroke-width="2"/>
+  
+  <!-- Wings/arms typing -->
+  <ellipse cx="75" cy="160" rx="18" ry="28" fill="url(#grad)" stroke="#1e1e3f" stroke-width="2" transform="rotate(-20 75 160)"/>
+  <ellipse cx="181" cy="160" rx="18" ry="28" fill="url(#grad)" stroke="#1e1e3f" stroke-width="2" transform="rotate(20 181 160)"/>
+</svg>
